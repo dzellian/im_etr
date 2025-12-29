@@ -1,0 +1,87 @@
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)\PowerBekiry(1)\bin\Debug\PowerBekiry(1).exe.config
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)\PowerBekiry(1)\bin\Debug\PowerBekiry(1).exe
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)\PowerBekiry(1)\bin\Debug\PowerBekiry(1).pdb
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).csproj.AssemblyReference.cache
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Form1.resources
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Properties.Resources.resources
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).csproj.GenerateResource.cache
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).csproj.CoreCompileInputs.cache
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).exe
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).pdb
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Dashboard.resources
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Products.resources
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)\PowerBekiry(1)\bin\Debug\MySql.Data.dll
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)\PowerBekiry(1)\bin\Debug\Google.Protobuf.dll
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)\PowerBekiry(1)\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)\PowerBekiry(1)\bin\Debug\Renci.SshNet.dll
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).csproj.CopyComplete
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Customers.resources
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Orders.resources
+C:\Users\user\Downloads\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\PowerBekiry(1).exe.config
+C:\Users\user\Downloads\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\PowerBekiry(1).exe
+C:\Users\user\Downloads\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\PowerBekiry(1).pdb
+C:\Users\user\Downloads\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\MySql.Data.dll
+C:\Users\user\Downloads\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\Google.Protobuf.dll
+C:\Users\user\Downloads\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\user\Downloads\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\Renci.SshNet.dll
+C:\Users\user\Downloads\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).csproj.AssemblyReference.cache
+C:\Users\user\Downloads\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Customers.resources
+C:\Users\user\Downloads\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Dashboard.resources
+C:\Users\user\Downloads\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Form1.resources
+C:\Users\user\Downloads\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Orders.resources
+C:\Users\user\Downloads\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Products.resources
+C:\Users\user\Downloads\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Properties.Resources.resources
+C:\Users\user\Downloads\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).csproj.GenerateResource.cache
+C:\Users\user\Downloads\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).csproj.CopyComplete
+C:\Users\user\Downloads\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).exe
+C:\Users\user\Downloads\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).pdb
+C:\Users\user\Downloads\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Stock.resources
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\PowerBekiry(1).exe.config
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\PowerBekiry(1).exe
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\PowerBekiry(1).pdb
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\MySql.Data.dll
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\Google.Protobuf.dll
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\Ubiety.Dns.Core.dll
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\Renci.SshNet.dll
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\MySql.Data.xml
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).csproj.AssemblyReference.cache
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Customers.resources
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Dashboard.resources
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Form1.resources
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Orders.resources
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Products.resources
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Properties.Resources.resources
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Stock.resources
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).csproj.GenerateResource.cache
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).csproj.CoreCompileInputs.cache
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).csproj.CopyComplete
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).exe
+C:\Users\Gabriela Guloy\source\repos\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).pdb
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).csproj.AssemblyReference.cache
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).exe
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).pdb
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\PowerBekiry(1).exe.config
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\PowerBekiry(1).exe
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\PowerBekiry(1).pdb
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\MySql.Data.dll
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\Google.Protobuf.dll
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\Ubiety.Dns.Core.dll
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\Renci.SshNet.dll
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\bin\Debug\MySql.Data.xml
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Customers.resources
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Dashboard.resources
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Form1.resources
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Orders.resources
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Products.resources
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Properties.Resources.resources
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Stock.resources
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).csproj.GenerateResource.cache
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry(1).csproj.CopyComplete
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Staff.resources
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.Signup.resources
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.CustomerDasboard.resources
+C:\Users\LENOVO\Downloads\PowerBekiry(Medyo Final)(C# WINFORMS) (1)\PowerBekiry(1)(C# WINFORMS)-20250106T110938Z-001\PowerBekiry(1)(C# WINFORMS)\PowerBekiry(1)\obj\Debug\PowerBekiry_1_.StaffDashboard.resources
